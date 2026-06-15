@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber Piano Login Challenge</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Doodles -->
+
+<div class="doodle d1">🎹</div>
+<div class="doodle d2">🤖</div>
+<div class="doodle d3">🎵</div>
+<div class="doodle d4">😎</div>
+
+<div class="container">
+
+    <!-- Stage 1 : Piano -->
+
+    <section id="pianoStage">
+
+        <h1>🎹 CYBER PIANO LOGIN</h1>
+
+        <p class="subtitle">
+            Only true geniuses can enter.<br>
+            Crack the melody to continue.
+        </p>
+
+        <div class="piano-wrap">
+
+            <div class="piano">
+
+                <div class="white" onclick="press('C',261.63,this)"></div>
+                <div class="white" onclick="press('D',293.66,this)"></div>
+                <div class="white" onclick="press('E',329.63,this)"></div>
+                <div class="white" onclick="press('F',349.23,this)"></div>
+                <div class="white" onclick="press('G',392.00,this)"></div>
+                <div class="white" onclick="press('A',440.00,this)"></div>
+                <div class="white" onclick="press('B',493.88,this)"></div>
+
+                <div class="black cs" onclick="press('C#',277.18,this)"></div>
+                <div class="black ds" onclick="press('D#',311.13,this)"></div>
+                <div class="black fs" onclick="press('F#',369.99,this)"></div>
+                <div class="black gs" onclick="press('G#',415.30,this)"></div>
+                <div class="black as" onclick="press('A#',466.16,this)"></div>
+
+            </div>
+
+        </div>
+
+        <p class="hint">
+            Hint: Start at C and climb upward.
+        </p>
+
+    </section>
+
+    <!-- Stage 2 : Magic Word -->
+
+    <section id="wordStage" style="display:none">
+
+        <h1>🪄 MAGIC WORD CHALLENGE</h1>
+
+        <p class="subtitle">
+            Use the object keyboard to type:
+        </p>
+
+        <div class="challengeWord">
+            SUPERCALIFRAGILISTICEXPIALIDOCIOUS
+        </div>
+
+        <div id="typedWord" class="typedBox"></div>
+
+        <div id="emojiKeyboard" class="emojiKeyboard"></div>
+
+    </section>
+
+    <!-- Stage 3 : Sentence -->
+
+    <section id="sentenceStage" style="display:none">
+
+        <h1>✍ SENTENCE CHALLENGE</h1>
+
+        <p class="subtitle">
+            Type this sentence using the object keyboard:
+        </p>
+
+        <div class="challengeWord">
+            EVERYTHING HAPPENS FOR A REASON!
+        </div>
+
+        <div id="typedSentence" class="typedBox"></div>
+
+        <div id="sentenceKeyboard" class="emojiKeyboard"></div>
+
+    </section>
+
+    <!-- Stage 4 : Funny Verification -->
+
+    <section id="verifyStage" style="display:none">
+
+        <h1>🤪 HUMAN VERIFICATION PORTAL</h1>
+
+        <form id="funnyForm">
+
+            <input
+            type="text"
+            placeholder="🧙 What do humans call you?"
+            required>
+
+            <input
+            type="text"
+            placeholder="🏠 Where is your secret hideout?"
+            required>
+
+            <input
+            type="text"
+            placeholder="🍕 Favourite emergency snack?"
+            required>
+
+            <select required>
+
+                <option value="">
+                    🦖 Are you definitely not a dinosaur?
+                </option>
+
+                <option>
+                    Yes, Human
+                </option>
+
+                <option>
+                    No, I am a toaster
+                </option>
+
+                <option>
+                    Rawrrrr
+                </option>
+
+            </select>
+
+            <button type="submit">
+                🚀 Launch Human Identity
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Stage 5 : Success -->
+
+    <section id="successStage" style="display:none">
+
+        <h1>🎉 HURRAYY U CRACKED IT!</h1>
+
+        <p class="bigText">
+            Everything happens for a reason!
+        </p>
+
+        <div id="quoteBox"></div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

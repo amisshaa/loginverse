@@ -1,0 +1,389 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:
+linear-gradient(135deg,#050505,#101820,#1b1b1b);
+overflow-x:hidden;
+position:relative;
+padding:20px;
+}
+
+/* Floating doodles */
+
+.doodle{
+position:absolute;
+font-size:40px;
+opacity:.12;
+animation:float 6s infinite ease-in-out;
+}
+
+.d1{top:5%;left:5%;}
+.d2{bottom:5%;left:8%;}
+.d3{top:8%;right:8%;}
+.d4{bottom:10%;right:10%;}
+
+@keyframes float{
+50%{
+transform:translateY(-20px) rotate(8deg);
+}
+}
+
+.container{
+width:100%;
+max-width:1100px;
+
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(18px);
+
+border:2px solid #00aaff;
+
+border-radius:25px;
+
+padding:30px;
+
+box-shadow:
+0 0 10px #00aaff,
+0 0 30px #00aaff,
+0 0 60px rgba(0,170,255,.3);
+
+animation:popup .8s ease;
+text-align:center;
+}
+
+@keyframes popup{
+
+from{
+opacity:0;
+transform:scale(.7);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+h1{
+color:white;
+margin-bottom:15px;
+text-shadow:0 0 15px #00aaff;
+}
+
+.subtitle{
+color:#ddd;
+line-height:1.7;
+margin-bottom:25px;
+}
+
+.hint{
+margin-top:20px;
+color:#aaa;
+font-size:.85rem;
+}
+
+/* Piano */
+
+.piano-wrap{
+overflow-x:auto;
+}
+
+.piano{
+position:relative;
+width:560px;
+height:260px;
+margin:auto;
+}
+
+.white{
+width:80px;
+height:250px;
+background:white;
+display:inline-block;
+border-radius:0 0 10px 10px;
+cursor:pointer;
+
+border:1px solid #00aaff;
+
+box-shadow:
+0 0 8px #00aaff,
+0 0 20px rgba(0,170,255,.4);
+
+transition:.15s;
+}
+
+.white:hover{
+transform:translateY(5px);
+}
+
+.white.active{
+background:#dcdcdc;
+}
+
+.black{
+position:absolute;
+
+width:50px;
+height:150px;
+
+background:#111;
+
+border-radius:0 0 10px 10px;
+
+cursor:pointer;
+
+z-index:10;
+
+border:1px solid #00aaff;
+
+box-shadow:
+0 0 10px #00aaff;
+
+transition:.15s;
+}
+
+.black:hover{
+transform:translateY(4px);
+}
+
+.black.active{
+background:#444;
+}
+
+.cs{left:55px;}
+.ds{left:135px;}
+.fs{left:295px;}
+.gs{left:375px;}
+.as{left:455px;}
+
+/* Challenge boxes */
+
+.challengeWord{
+
+padding:20px;
+
+margin:20px auto;
+
+max-width:800px;
+
+border:2px solid #00aaff;
+
+border-radius:15px;
+
+word-break:break-word;
+
+color:white;
+
+box-shadow:
+0 0 10px #00aaff;
+
+}
+
+.typedBox{
+
+min-height:80px;
+
+padding:20px;
+
+margin:20px auto;
+
+max-width:800px;
+
+border:2px solid #00aaff;
+
+border-radius:15px;
+
+color:#00ffff;
+
+font-size:1.2rem;
+
+word-break:break-word;
+
+box-shadow:
+0 0 10px #00aaff,
+0 0 20px rgba(0,170,255,.3);
+
+}
+
+/* Emoji Keyboard */
+
+.emojiKeyboard{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(90px,1fr));
+
+gap:15px;
+
+margin-top:25px;
+
+}
+
+.emojiBtn{
+
+background:rgba(255,255,255,.08);
+
+padding:18px;
+
+font-size:2rem;
+
+border-radius:15px;
+
+cursor:pointer;
+
+border:2px solid #00aaff;
+
+color:white;
+
+box-shadow:
+0 0 10px #00aaff,
+0 0 20px rgba(0,170,255,.3);
+
+transition:.3s;
+}
+
+.emojiBtn:hover{
+
+transform:
+translateY(-5px)
+scale(1.05);
+
+}
+
+/* Funny Form */
+
+#funnyForm{
+
+max-width:600px;
+
+margin:auto;
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+input,select{
+
+padding:15px;
+
+border:none;
+
+outline:none;
+
+border-radius:15px;
+
+background:#111;
+
+color:white;
+
+border:2px solid #00aaff;
+
+box-shadow:
+0 0 10px rgba(0,170,255,.4);
+
+}
+
+button{
+
+padding:15px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+border:none;
+
+border-radius:15px;
+
+background:#00aaff;
+
+color:white;
+
+font-size:1rem;
+
+transition:.3s;
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+box-shadow:
+0 0 15px #00aaff,
+0 0 30px #00aaff;
+
+}
+
+/* Success */
+
+.bigText{
+
+font-size:1.3rem;
+
+margin:20px 0;
+
+color:#00ffff;
+
+}
+
+#quoteBox{
+
+margin-top:25px;
+
+padding:25px;
+
+border:2px solid #00aaff;
+
+border-radius:15px;
+
+color:white;
+
+font-size:1.1rem;
+
+line-height:1.8;
+
+box-shadow:
+0 0 15px rgba(0,170,255,.4);
+
+}
+
+/* Mobile */
+
+@media(max-width:700px){
+
+.piano{
+transform:scale(.75);
+transform-origin:center;
+}
+
+}
+
+@media(max-width:500px){
+
+.piano{
+transform:scale(.6);
+}
+
+h1{
+font-size:1.4rem;
+}
+
+.challengeWord{
+font-size:.8rem;
+}
+
+}
